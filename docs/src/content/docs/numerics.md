@@ -1,9 +1,6 @@
 ---
 title: Numerics
-layout: ../layouts/Base.astro
 ---
-
-# Numerics
 
 SAPIC combines a particle-in-cell (PIC) method with adaptive mesh refinement (AMR) to efficiently resolve plasma dynamics across multiple length scales.
 
