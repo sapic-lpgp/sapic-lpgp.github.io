@@ -1,25 +1,31 @@
-name: Docs CI
+name: Docs
+
+# The Astro + Starlight site in docs/, built on every push and pull request with the shared
+# workflow of max-models/maxpages; deployed to GitHub Pages (at the root) from main.
 
 on:
+  push:
+    branches: ["main"]
   pull_request:
-    branches:
-      - main
+    branches: ["main"]
+  workflow_dispatch:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: docs-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  build-test:
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-          cache: "npm"
-
-      - run: npm ci
-
-      - run: npm run build
+  docs:
+    uses: max-models/maxpages/.github/workflows/docs.yml@v0
+    with:
+      notebooks: false
+      deploy-branch: main
+      smoke-paths: |
+        gallery/index.html
+        plasma-physics/index.html
+        numerics/index.html

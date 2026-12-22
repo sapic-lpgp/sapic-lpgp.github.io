@@ -1,0 +1,63 @@
+---
+title: SAPIC
+description: SAPIC is a 3D-PIC AMR code developed at the Laboratoire des Gaz et des Plasmas (LPGP) in Paris, France.
+template: splash
+hero:
+  tagline: A 3D particle-in-cell code with adaptive mesh refinement, for magnetized plasmas in complex geometries.
+  actions:
+    - text: Documentation
+      link: https://sapic-lpgp.github.io/sapic
+      icon: right-arrow
+    - text: Gallery
+      link: /gallery/
+      variant: minimal
+---
+
+import { Image } from 'astro:assets';
+import StartHere from '@max-models/maxpages/components/StartHere.astro';
+import magnetron from '../../assets/banner1.png';
+import spokes from '../../assets/banner2.png';
+import amr from '../../assets/banner3.png';
+
+SAPIC is a 3D-PIC AMR code developed at the Laboratoire des Gaz et des Plasmas ([LPGP](https://www.lpgp.universite-paris-saclay.fr)) in Paris, France.
+It is designed for the simulation of magnetized plasmas in complex geometries, with a particular focus on magnetron applications.
+SAPIC is built as an adaptive mesh refinement (AMR) code with a particle-in-cell (PIC) method for plasma simulation, and is developed in C++ with a Python interface for pre- and post-processing.
+
+## Start here
+
+<StartHere />
+
+## Applications and methods
+
+<figure>
+	<Image src={magnetron} alt="A magnetron discharge seen from the side and from the front" />
+	<figcaption>**Magnetrons.** HiPiMS devices are used for thin film deposition in the semiconductor industry.</figcaption>
+</figure>
+
+<figure>
+	<Image src={spokes} alt="Spokes in a magnetron discharge" />
+	<figcaption>**Spoke formation.** SAPIC is designed for simulating spoke formation in magnetrons. Ref: J Hnilica et al 2018 J. Phys. D: Appl. Phys. 51 095204</figcaption>
+</figure>
+
+<figure>
+	<Image src={amr} alt="The refinement levels of an adaptive mesh, stacked and seen from above" />
+	<figcaption>**Numerical methods.** SAPIC uses an adaptive mesh refinement (AMR) method to efficiently simulate complex geometries, and a particle-in-cell (PIC) method for plasma simulation.</figcaption>
+</figure>
+
+## The SAPIC team
+
+[Adrien](https://github.com/ThinkPlasma) and [Max](https://github.com/max-models) are the main developers of SAPIC.
+Adrien is a research engineer at the Laboratoire des Gaz et des Plasmas (LPGP) in Paris, France.
+Max is a Postdoctoral researcher at Max Planck Institute for Plasma Physics (IPP) in Garching, Germany.
+From October 2026, Max will be a postdoctoral fellow at LPGP as a part of the [STAR-Phy](https://www.cofund-physics.universite-paris-saclay.fr) program.
+Both Adrien and Max have a background in plasma physics and computational methods.
+
+## Documentation
+
+The documentation for SAPIC is available [here](https://sapic-lpgp.github.io/sapic).
+
+## Reference publication
+
+This is the reference publication for SAPIC. Please cite this paper when using SAPIC in your research:
+
+...

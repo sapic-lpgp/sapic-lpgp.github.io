@@ -1,9 +1,6 @@
 ---
 title: Gallery
-layout: ../layouts/Base.astro
 ---
-
-# Gallery
 
 This page will collect simulation snapshots and visualisations produced with SAPIC.
 The images below illustrate the spoke structures that emerge in magnetron discharges, characterised by a localised enhancement of the ionisation rate $S_i$.

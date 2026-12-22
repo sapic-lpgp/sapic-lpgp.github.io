@@ -1,9 +1,6 @@
 ---
 title: Plasma physics
-layout: ../layouts/Base.astro
 ---
-
-# Plasma physics
 
 Magnetized plasmas are governed by the interplay of particle dynamics and electromagnetic fields.
 A key quantity is the plasma frequency, which sets the timescale for collective electron oscillations:

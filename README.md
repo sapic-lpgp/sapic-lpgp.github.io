@@ -1,40 +1,28 @@
 # SAPIC landing page
 
-## Local setup
-
-```bash
-npm install
-```
+The website at https://sapic-lpgp.github.io, built with [Astro](https://astro.build),
+[Starlight](https://starlight.astro.build) and the shared theme
+[maxpages](https://github.com/max-models/maxpages).
 
 ## Run locally
 
-```bash
-npm run dev
-```
-
-Open `http://localhost:4321`.
-
-## Build static site
+Requires Node.js 22.12 or newer.
 
 ```bash
-npm run build
+cd docs
+npm install
+npm run dev      # http://localhost:4321, without the link check
+npm run build    # static site in docs/dist/, with the link check
 ```
-
-The generated site is written to `dist/`.
-
-This fetches metadata from doi.org and overwrites the `<tbody>` in `src/pages/publications.astro`.
 
 ## Customize the website
 
-1. Edit the landing page at `src/pages/index.astro`.
-2. Add code pages under `src/content/codes/`; they are automatically included under the Codes menu and get their own page. Each file needs a `title` frontmatter field:
+1. Edit the landing page at `docs/src/content/docs/index.mdx`.
+2. Add pages as Markdown/MDX files in `docs/src/content/docs/`; the path of a file is its URL.
+   Each needs a `title` in its frontmatter.
+3. Link new pages in `nav` (header) and `sidebar` in `docs/astro.config.mjs`.
 
-   ```md
-   ---
-   title: MyCode
-   ---
+## Deployment
 
-   Your content here.
-   ```
-
-3. Add non-code pages under `src/pages/` and add a nav link in `src/layouts/Base.astro`.
+`.github/workflows/docs.yml` builds and deploys the site on every push to `main`. In the repository
+settings, Pages → Source must be set to **GitHub Actions**.
